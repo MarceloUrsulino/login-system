@@ -20,7 +20,7 @@ const jwt = require('jsonwebtoken')
             if(err.name === 'TokenExpiredError'){
                 return res.status(401).json({ message: 'token expirado.'})
             }else{
-                return res.status(401).json({ message: 'Tóken inválido.'})
+                return res.status(401).json({ message: 'Token inválido.'})
             }
             
         }

@@ -8,7 +8,7 @@ const jwt = require('jsonwebtoken')
 
 jest.mock('jsonwebtoken', () => {
     return {
-        sign: jest.fn()
+        sign: jest.fn()  
     }
 })
 

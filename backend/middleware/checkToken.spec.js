@@ -42,6 +42,7 @@ describe('checkToken',  () => {
         expect(res.status).toHaveBeenCalledWith(401)
         expect(res.json).toHaveBeenCalledWith({message: 'token expirado.'})
         expect(next).not.toHaveBeenCalled()
+        expect(jwt.verify).toHaveBeenCalledWith('token-falso', process.env.JWT_SECRET, {algorithms: ['HS256']})
     })
 
 })

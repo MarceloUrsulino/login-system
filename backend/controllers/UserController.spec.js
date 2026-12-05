@@ -216,7 +216,7 @@ jest.mock('../models/User.js', () => {
             await Usercontroller.login(req,res)
 
             expect(res.status).toHaveBeenCalledWith(401)
-            expect(res.json).toHaveBeenCalledWith({message: 'A Usuário ou senha incorreta.'})
+            expect(res.json).toHaveBeenCalledWith({message: 'Usuário ou senha incorreta.'})
             expect(bcrypt.compare).toHaveBeenCalledWith('abcdeee1235', 'testando')
         })
 

@@ -180,7 +180,7 @@ jest.mock('../models/User.js', () => {
 
         })
 
-        test('Retorna 422 quando o usuário não é encontrado.', async () => {
+        test('Retorna 401 quando o usuário não é encontrado.', async () => {
             const req = {
                 body: {
                     email: 'admin@gmail.com',
@@ -199,7 +199,7 @@ jest.mock('../models/User.js', () => {
             expect(User.findOne).toHaveBeenCalled()
         })
 
-        test('Retorna 422 quando a senha estiver incorreta.', async () => {
+        test('Retorna 401 quando a senha estiver incorreta.', async () => {
             const req = {
                 body: {
                     email: 'admin@gmail.com',

@@ -91,13 +91,13 @@ module.exports = class Usercontroller{
             //check user in the database
             const userExists = await User.findOne({where: {email: email}})
             if(!userExists){
-                res.status(422).json({message: 'Usuário não encontrado.'})
+                res.status(401).json({message: 'Usuário ou senha incorreta.'})
                 return
             }
             //check hash with password
             const checkPassword = await bcrypt.compare(password, userExists.password)
             if(!checkPassword){
-                res.status(422).json({message: 'A senha está incorreta.'})
+                res.status(401).json({message: 'Usuário ou senha incorreta.'})
                 return
             }
 

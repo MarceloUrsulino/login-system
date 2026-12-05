@@ -8,6 +8,4 @@ router.post('/login', UserController.login)
 router.post('/resetpassword', checkToken, UserController.resetPassword)
 
 
-
-
 module.exports = router

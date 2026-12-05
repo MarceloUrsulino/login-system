@@ -2,11 +2,8 @@ require('dotenv').config()
 
 const app = require('./app')
 
-
 const db = require('./db/conn')
 const User = require('./models/User')
-
-
 
 db.
 sync()

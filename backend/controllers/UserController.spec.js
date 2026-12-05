@@ -194,8 +194,8 @@ jest.mock('../models/User.js', () => {
             User.findOne.mockResolvedValue(null)
 
             await Usercontroller.login(req,res)
-            expect(res.status).toHaveBeenCalledWith(422)
-            expect(res.json).toHaveBeenCalledWith({message: 'Usuário não encontrado.'})
+            expect(res.status).toHaveBeenCalledWith(401)
+            expect(res.json).toHaveBeenCalledWith({message: 'Usuário ou senha incorreta.'})
             expect(User.findOne).toHaveBeenCalled()
         })
 
@@ -215,8 +215,8 @@ jest.mock('../models/User.js', () => {
 
             await Usercontroller.login(req,res)
 
-            expect(res.status).toHaveBeenCalledWith(422)
-            expect(res.json).toHaveBeenCalledWith({message: 'A senha está incorreta.'})
+            expect(res.status).toHaveBeenCalledWith(401)
+            expect(res.json).toHaveBeenCalledWith({message: 'A Usuário ou senha incorreta.'})
             expect(bcrypt.compare).toHaveBeenCalledWith('abcdeee1235', 'testando')
         })
 

@@ -119,7 +119,7 @@ module.exports = class Usercontroller{
                 const userExists = await User.findOne({where: {id: id}})
 
                 if(!userExists){
-                    res.status(422).json({message: 'Usuário não encontrado'})
+                    res.status(422).json({message: 'Usuário não encontrado.'})
                     return
                 }
 

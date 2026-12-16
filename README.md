@@ -1,6 +1,6 @@
 # Login System
 
-API de autenticação backend feita em Node.js, com registro, login, recuperação de senha e proteção de rotas via JWT. Projeto de portfólio, construído com foco em segurança desde a base, não só funcionalidade.
+API de autenticação backend feita em Node.js, com registro, login, redefinição de senha e proteção de rotas via JWT. Projeto de portfólio, construído com foco em segurança desde a base, não só funcionalidade.
 
 ## Stack
 

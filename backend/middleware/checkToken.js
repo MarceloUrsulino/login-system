@@ -6,7 +6,7 @@ const jwt = require('jsonwebtoken')
             return
         }
         const authHeader = req.headers.authorization //pega o texto do header   
-        const token = authHeader.split(" ")[1] //separa e pega o segundo segundo pedaço do header
+        const token = authHeader.split(" ")[1] //separa e pega o segundo pedaço do header
          
 
         try {
